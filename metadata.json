@@ -1,0 +1,6 @@
+{
+  "name": "W.O.L.F. Citadel — 3D Tactical Chess & Warrior Radio",
+  "description": "3D tactical chess arena with upgraded FIDE rules, quiescence alpha-beta AI, 6-dice Cause & Effect mechanics, Warrior Radio 432Hz synth, and dual polar direct-drive DJ turntables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
